@@ -1,16 +1,60 @@
-## Hi there 👋
 
-<!--
-**NiazminDev/NiazminDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Niazmin Khan
 
-Here are some ideas to get you started:
+Full Stack Web Developer | Database Specialist | Networking Professional
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I am Niazmin Khan, a technology enthusiast specializing in Full Stack Web Development, Database Management, and Computer Networking. I enjoy building modern websites, managing databases, and working with network infrastructure.
+
+## 💻 Full Stack Web Development
+- Frontend Development
+- Backend Development
+- HTML5 & CSS3
+- JavaScript
+- React.js
+- Node.js
+- PHP
+- Responsive Web Design
+- REST API Integration
+
+## 🗄️ Database Management
+- Database Design
+- MySQL
+- MongoDB
+- SQL
+- Database Administration
+- Data Management
+- Database Optimization
+
+## 🌐 Computer Networking
+- CCNA
+- Cisco Networking
+- Routing & Switching
+- IP Addressing
+- Subnetting
+- LAN & WAN
+- Network Configuration
+- Network Troubleshooting
+- Network Administration
+- Cisco Packet Tracer
+
+## 🛠️ Tools & Technologies
+- Git & GitHub
+- Visual Studio Code
+- Cisco Packet Tracer
+- Linux
+- Windows
+
+## 🎯 Professional Focus
+- Full Stack Web Development
+- Database Management & Administration
+- Computer Networking
+- Network Infrastructure
+- Web Technologies
+
+## 🤝 Connect With Me
+- GitHub: https://github.com/NiazminDev
+
+---
+**Building Websites | Managing Databases | Connecting Networks**
